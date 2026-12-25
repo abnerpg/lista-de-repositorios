@@ -1,0 +1,292 @@
+REPOSITÓRIOS ENVIADOS
+Um bloco por repositório, na ordem de envio.
+
+1. Claude Code Game Studios
+   Link:     https://github.com/Donchitos/Claude-Code-Game-Studios
+   Enviado:  2026-12-24
+   O que é:  comandos e agentes de estúdio de jogos para o Claude Code
+   Licença:  MIT
+   Situação: instalado em parte (em .claude/)
+
+2. MapAnything
+   Link:     https://github.com/facebookresearch/map-anything
+   Enviado:  2026-12-24
+   O que é:  reconstrução de cenas em 3D a partir de fotos (Meta)
+   Licença:  Apache 2.0 no código; o modelo padrão proíbe uso comercial
+   Situação: não instalado (não serve ao jogo em 2D)
+
+3. Hunyuan3D 2.0
+   Link:     https://github.com/Tencent-Hunyuan/Hunyuan3D-2
+   Enviado:  2026-12-24
+   O que é:  gera modelos 3D (forma e textura) a partir de uma imagem (Tencent)
+   Licença:  própria da Tencent; não vale na União Europeia, no Reino Unido e na
+             Coreia do Sul, nem para usar ou mostrar lá o que ele gerar
+   Situação: não instalado (só faria sentido se o jogo for para 3D)
+
+4. JSXGraph
+   Link:     https://github.com/jsxgraph/jsxgraph
+   Enviado:  2026-12-24
+   O que é:  geometria interativa e gráficos de função para sites
+   Licença:  LGPL 3.0
+   Situação: não instalado (feito para sites; o jogo é em Godot)
+
+5. Manim
+   Link:     https://github.com/manimCommunity/manim
+   Enviado:  2026-12-24
+   O que é:  animações explicativas em vídeo, feitas em Python
+   Licença:  MIT
+   Situação: não instalado (poderia servir a vídeos, não ao jogo)
+
+6. Chart-fx
+   Link:     https://github.com/fair-acc/chart-fx
+   Enviado:  2026-12-24
+   O que é:  gráficos científicos em tempo real para Java
+   Licença:  LGPL 3.0
+   Situação: não instalado (o jogo não usa Java)
+
+7. Anime.js
+   Link:     https://github.com/juliangarnier/anime
+   Enviado:  2026-12-24
+   O que é:  animação em JavaScript
+   Licença:  MIT
+   Situação: não instalado (feito para sites; o jogo é em Godot)
+
+8. Motion
+   Link:     https://github.com/motiondivision/motion
+   Enviado:  2026-12-24
+   O que é:  animação para React e JavaScript
+   Licença:  MIT
+   Situação: não instalado (feito para sites; o jogo é em Godot)
+
+9. Lottie Web
+   Link:     https://github.com/airbnb/lottie-web
+   Enviado:  2026-12-24
+   O que é:  toca animações do After Effects em sites e apps
+   Licença:  MIT
+   Situação: não instalado (feito para sites; o jogo é em Godot)
+
+10. Remotion
+    Link:     https://github.com/remotion-dev/remotion
+    Enviado:  2026-12-24
+    O que é:  cria vídeos por código, com React
+    Licença:  própria; grátis para pessoa física e empresa de até 3 funcionários
+    Situação: não instalado (candidato para o vídeo de divulgação)
+
+11. Ola
+    Link:     https://github.com/franciscop/ola
+    Enviado:  2026-12-24
+    O que é:  suaviza a mudança de números em JavaScript
+    Licença:  MIT
+    Situação: não instalado (feito para sites; o jogo é em Godot)
+
+12. Shifty
+    Link:     https://github.com/jeremyckahn/shifty
+    Enviado:  2026-12-24
+    O que é:  animação em TypeScript
+    Licença:  MIT
+    Situação: não instalado (feito para sites; o jogo é em Godot)
+
+13. TweenJS
+    Link:     https://github.com/createjs/tweenjs
+    Enviado:  2026-12-24
+    O que é:  animação em JavaScript; sem mudanças desde 2023
+    Licença:  MIT
+    Situação: não instalado (feito para sites; o jogo é em Godot)
+
+14. Three.js
+    Link:     https://github.com/mrdoob/three.js
+    Enviado:  2026-12-24
+    O que é:  3D em sites
+    Licença:  MIT
+    Situação: não instalado (feito para sites; o jogo é em Godot)
+
+15. Konva
+    Link:     https://github.com/konvajs/konva
+    Enviado:  2026-12-24
+    O que é:  desenho 2D interativo em sites
+    Licença:  MIT
+    Situação: não instalado (feito para sites; o jogo é em Godot)
+
+16. Two.js
+    Link:     https://github.com/jonobr1/two.js
+    Enviado:  2026-12-24
+    O que é:  desenho 2D em sites
+    Licença:  MIT
+    Situação: não instalado (feito para sites; o jogo é em Godot)
+
+17. Lume
+    Link:     https://github.com/lume/lume
+    Enviado:  2026-12-24
+    O que é:  elementos 3D em HTML
+    Licença:  MIT
+    Situação: não instalado (feito para sites; o jogo é em Godot)
+
+18. Sculta
+    Link:     https://github.com/wrong-nebula/sculta
+    Enviado:  2026-12-24
+    O que é:  modelagem 3D por comandos, para agentes de IA
+    Licença:  GPL 3.0
+    Situação: não instalado (só faria sentido se o jogo for para 3D)
+
+19. Pixelfx
+    Link:     https://github.com/patch-gg/pixelfx
+    Enviado:  2026-12-24
+    O que é:  244 efeitos em pixel art, com skill para criar outros
+    Licença:  MIT
+    Situação: em uso, só o método (as partículas dos golpes); as folhas de efeito
+             saíram do jogo na 0.18.0
+
+20. Unslop
+    Link:     https://github.com/heydamir/unslop
+    Enviado:  2026-12-24
+    O que é:  skill que melhora o visual de telas com cara de IA
+    Licença:  CC BY 4.0 (exige crédito)
+    Situação: não instalado (voltado a sites; as ideias poderiam valer para os menus)
+
+21. AffectUI
+    Link:     https://github.com/flohoeller/affectui
+    Enviado:  2026-12-24
+    O que é:  componentes React para apps com agentes de IA
+    Licença:  MIT
+    Situação: não instalado (feito para sites; o jogo é em Godot)
+
+22. Stack Diagram
+    Link:     https://github.com/caru-ini/stack-diagram
+    Enviado:  2026-12-24
+    O que é:  skill que desenha diagramas de arquitetura de sistemas
+    Licença:  MIT
+    Situação: não instalado (não tem uso no jogo)
+
+23. Polyfork
+    Link:     https://github.com/lucas-martinic/polyfork-catalog
+    Enviado:  2026-12-24
+    O que é:  4.389 modelos 3D simples (low-poly)
+    Licença:  uso comercial livre; arquivos em CC BY 4.0
+    Situação: não instalado (só faria sentido se o jogo for para 3D)
+
+24. Jolt Physics
+    Link:     https://github.com/jrouwe/JoltPhysics
+    Enviado:  2026-12-24
+    O que é:  física 3D
+    Licença:  MIT
+    Situação: não instalado (o Godot já traz o equivalente)
+
+25. Meshoptimizer
+    Link:     https://github.com/zeux/meshoptimizer
+    Enviado:  2026-12-24
+    O que é:  deixa modelos 3D mais leves
+    Licença:  MIT
+    Situação: não instalado (o Godot já traz o equivalente)
+
+26. ozz-animation
+    Link:     https://github.com/guillaumeblanc/ozz-animation
+    Enviado:  2026-12-24
+    O que é:  animação de esqueleto 3D em C++
+    Licença:  MIT
+    Situação: não instalado (o Godot já traz o equivalente)
+
+27. Recast Navigation
+    Link:     https://github.com/recastnavigation/recastnavigation
+    Enviado:  2026-12-24
+    O que é:  caminhos para personagens em 3D
+    Licença:  Zlib
+    Situação: não instalado (o Godot já traz o equivalente)
+
+28. Effekseer
+    Link:     https://github.com/effekseer/Effekseer
+    Enviado:  2026-12-24
+    O que é:  editor de efeitos de partículas; tem extensão para Godot 4
+    Licença:  MIT
+    Situação: não instalado (o jogo já tem partículas próprias)
+
+29. FastNoise2
+    Link:     https://github.com/Auburn/FastNoise2
+    Enviado:  2026-12-24
+    O que é:  gerador de ruído para terrenos e texturas, em C++
+    Licença:  MIT
+    Situação: não instalado (o ruído que o Godot já traz basta)
+
+30. Terrain3D
+    Link:     https://github.com/TokisanGames/Terrain3D
+    Enviado:  2026-12-24
+    O que é:  editor de terrenos 3D para Godot 4
+    Licença:  MIT
+    Situação: não instalado (só faria sentido se o jogo for para 3D)
+
+31. FastNoise2 para Godot
+    Link:     https://github.com/Zylann/godot_fast_noise_2
+    Enviado:  2026-12-24
+    O que é:  extensão que leva o FastNoise2 ao Godot 4.4 ou mais novo
+    Licença:  MIT
+    Situação: não instalado (o ruído que o Godot já traz basta)
+
+32. Material Maker
+    Link:     https://github.com/RodZill4/material-maker
+    Enviado:  2026-12-24
+    O que é:  editor de texturas por blocos, feito em Godot
+    Licença:  MIT
+    Situação: não instalado (mais útil em 3D; a arte atual é pixel art própria)
+
+33. Voxel Tools
+    Link:     https://github.com/arendvw/voxeltools
+    Enviado:  2026-12-24
+    O que é:  geometria em cubos para o Rhino (Grasshopper); parado desde 2022
+    Licença:  MIT
+    Situação: não instalado (não funciona no Godot)
+
+34. Poly Haven (site)
+    Link:     https://polyhaven.com/
+    Enviado:  2026-12-24
+    O que é:  modelos, texturas e céus 3D realistas
+    Licença:  CC0 (livre)
+    Situação: não instalado (só faria sentido se o jogo for para 3D)
+
+35. Poly Haven Assets
+    Link:     https://github.com/Poly-Haven/polyhavenassets
+    Enviado:  2026-12-24
+    O que é:  extensão do Blender que baixa o acervo do Poly Haven
+    Licença:  GPL 3.0 (só a extensão)
+    Situação: não instalado (só faria sentido se o jogo for para 3D)
+
+36. UniRig
+    Link:     https://github.com/VAST-AI-Research/UniRig
+    Enviado:  2026-12-24
+    O que é:  cria esqueletos para modelos 3D com IA; pede 8 GB de vídeo
+    Licença:  MIT
+    Situação: não instalado (só para 3D, e a placa de vídeo daqui tem 6 GB)
+
+37. sfx-skill
+    Link:     https://github.com/owoevan-dev/sfx-skill
+    Enviado:  2026-12-24
+    O que é:  skill que cria efeitos sonoros por camadas
+    Licença:  MIT
+    Situação: instalado e em uso (sons de golpe por elemento)
+
+38. Ponytail
+    Link:     https://github.com/DietrichGebert/ponytail
+    Enviado:  2026-12-24
+    O que é:  plugin do Claude Code que o faz escrever só o código necessário
+    Licença:  MIT
+    Situação: instalado em parte (3 comandos em .claude/skills/, sem os hooks)
+
+39. Reference to Game
+    Link:     https://github.com/gokayfem/reference-to-game
+    Enviado:  2026-12-24
+    O que é:  skill que transforma uma imagem ou vídeo de referência em jogo jogável
+    Licença:  MIT no código; a arte dos exemplos tem regras à parte
+    Situação: instalado como plugin do Claude Code, para todos os projetos (feito
+              para jogos novos de navegador, em Three.js)
+
+40. Node.js
+    Link:     https://github.com/nodejs/node
+    Enviado:  2026-12-24
+    O que é:  roda JavaScript fora do navegador; traz o npm
+    Licença:  MIT (partes de terceiros têm licenças próprias)
+    Situação: instalado no computador, versão 26.15.1 (para os jogos em Three.js)
+
+41. FFmpeg
+    Link:     https://github.com/FFmpeg/FFmpeg
+    Enviado:  2026-12-24
+    O que é:  converte, corta e lê arquivos de vídeo e áudio
+    Licença:  LGPL 2.1 no código; a versão instalada é GPL 3.0
+    Situação: instalado no computador, versão 9.1 (para referências em vídeo e áudio)
